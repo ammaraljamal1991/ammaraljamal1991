@@ -3,8 +3,8 @@
  
 <p align="center">
   <a href="https://ammar-resume.application-site.online"><img src="https://img.shields.io/badge/Resume-ammar--resume.application--site.online-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Resume"/></a>
-  <a href="https://www.linkedin.com/in/ammaraljamal/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:ammar.aljamal.sa1@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
  
 ---
@@ -70,12 +70,11 @@
  
 ---
  
-### 📊 GitHub stats
+### 📌 Public projects
  
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ammaraljamal1991&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammaraljamal1991&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
+| Project | Description |
+|---|---|
+| 🌐 [**ammar-resume**](https://github.com/ammaraljamal1991/ammar-resume) | Bilingual (EN/AR, RTL) resume site with PDF export — self-hosted on Linux behind Cloudflare Tunnel. |
  
 ---
  
